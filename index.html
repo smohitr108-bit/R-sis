@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090b22">
+  <meta name="description" content="A little universe made to celebrate Kinjal.">
+  <title>For Kinjal ✨ | A Little Universe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <canvas id="starfield" aria-hidden="true"></canvas>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <section class="welcome-screen" id="welcome" aria-labelledby="welcome-title">
+    <div class="welcome-orbit orbit-a" aria-hidden="true"></div>
+    <div class="welcome-orbit orbit-b" aria-hidden="true"></div>
+    <div class="welcome-content">
+      <div class="tiny-label"><span class="status-dot"></span> A LITTLE UNIVERSE, MADE WITH LOVE</div>
+      <div class="hero-heart" aria-hidden="true"><span>♡</span><i>✦</i><b>✧</b></div>
+      <p class="eyebrow">A special little surprise for</p>
+      <h1 id="welcome-title">Hey <span>Kinjal!</span> <span class="emoji">💖</span></h1>
+      <p class="welcome-subtitle">This Little Universe<br class="mobile-break"> Is Just For You!</p>
+      <p class="welcome-note">A few little stars, a little magic, and a whole lot of appreciation.</p>
+      <button class="button button-primary" id="open-surprise">
+        <span>Open Your Surprise</span><span class="button-sparkle">✦</span>
+      </button>
+      <div class="scroll-hint"><span></span> YOUR MOMENT STARTS HERE</div>
+    </div>
+    <div class="float-decor decor-butterfly butterfly-one" aria-hidden="true">🦋</div>
+    <div class="float-decor decor-butterfly butterfly-two" aria-hidden="true">🦋</div>
+    <div class="float-decor decor-star star-one" aria-hidden="true">✦</div>
+    <div class="float-decor decor-star star-two" aria-hidden="true">✧</div>
+    <div class="float-decor decor-heart heart-one" aria-hidden="true">♡</div>
+  </section>
+
+  <main id="main-content" class="site-content" hidden>
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="Kinjal's little universe home"><span class="brand-mark">✦</span><span>for <strong>Kinjal</strong></span></a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#bond">Our Bond</a><a href="#surprise">Surprise</a><a href="#reasons">You’re Special</a><a href="#message">A Note</a>
+      </nav>
+      <button class="music-toggle" id="music-toggle" aria-pressed="false" title="Toggle optional ambient music"><span class="music-icon">♫</span><span id="music-label">Music off</span></button>
+    </header>
+
+    <section class="hero section-shell" id="home">
+      <div class="hero-copy reveal">
+        <div class="tiny-label"><span class="status-dot"></span> YOUR OWN LITTLE GALAXY</div>
+        <p class="eyebrow">To my wonderful sister</p>
+        <h2>A universe of<br><span>little things</span><br>just for you.</h2>
+        <p class="hero-description">Because some people make ordinary days feel a little brighter. This tiny corner of the internet is here to celebrate you, Kinjal. 💗</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#bond">Explore your universe <span>↗</span></a>
+          <button class="button button-ghost" id="hero-celebrate">Make it sparkle <span>✧</span></button>
+        </div>
+        <div class="hero-signature"><span class="signature-line"></span><span>A little gift from your brother</span></div>
+      </div>
+      <div class="cosmic-art reveal" aria-label="Decorative glowing planet and stars">
+        <div class="cosmic-ring ring-one"></div><div class="cosmic-ring ring-two"></div>
+        <div class="planet"><div class="planet-shine"></div><div class="planet-crater crater-one"></div><div class="planet-crater crater-two"></div><div class="planet-crater crater-three"></div></div>
+        <span class="planet-satellite">✦</span><span class="planet-star star-a">✧</span><span class="planet-star star-b">✦</span>
+        <span class="orbit-label label-a">KINDNESS</span><span class="orbit-label label-b">LIGHT</span>
+        <div class="art-caption"><span class="caption-dot"></span> MADE OF LITTLE WONDERS</div>
+      </div>
+      <div class="hero-bottom-note"><span>01 / A LITTLE UNIVERSE</span><span>SCROLL TO DISCOVER ↓</span></div>
+    </section>
+
+    <section class="section-shell bond-section" id="bond">
+      <div class="section-heading reveal"><p class="eyebrow">Something worth celebrating</p><h2>Our <span>special bond</span></h2><p>Not every beautiful thing needs a big explanation. Some bonds are simply special.</p></div>
+      <div class="bond-grid">
+        <article class="glass-card bond-card reveal"><div class="card-icon icon-pink">♡</div><p class="card-kicker">A FAMILY KIND OF MAGIC</p><h3>A bond of our own</h3><p>Brother and sister: two different personalities, one family story, and a connection worth appreciating in its own little way.</p><span class="card-number">01</span></article>
+        <article class="glass-card bond-card featured-card reveal"><div class="card-icon icon-cyan">✦</div><p class="card-kicker">A LITTLE REMINDER</p><h3>You matter, Kinjal.</h3><p>This page is a small reminder that you deserve kindness, encouragement, laughter, and all the good things life has to offer.</p><span class="card-number">02</span></article>
+        <article class="glass-card bond-card reveal"><div class="card-icon icon-purple">☾</div><p class="card-kicker">ALWAYS ROOM TO GROW</p><h3>Your own bright path</h3><p>Keep discovering what you love, learning new things, and becoming more and more yourself—one day at a time.</p><span class="card-number">03</span></article>
+      </div>
+    </section>
+
+    <section class="surprise-section" id="surprise">
+      <div class="section-shell surprise-grid">
+        <div class="surprise-copy reveal"><p class="eyebrow">A tiny box of happiness</p><h2>There’s a little<br><span>magic inside.</span></h2><p>Every gift doesn’t need wrapping paper. Sometimes, a little moment of joy is enough.</p><p class="small-hint">Tap the gift to open it ✨</p></div>
+        <div class="gift-stage reveal">
+          <div class="gift-spark spark-1">✦</div><div class="gift-spark spark-2">✧</div><div class="gift-spark spark-3">✦</div>
+          <button class="gift-button" id="gift-button" aria-label="Open the animated gift box" aria-expanded="false">
+            <div class="gift-glow"></div><div class="gift-lid"><div class="gift-lid-ribbon"></div></div><div class="gift-box"><div class="gift-ribbon"></div><div class="gift-bow"></div></div><div class="gift-message">YOU’RE<br>AMAZING ✨</div>
+          </button>
+          <p class="gift-caption" id="gift-caption">A little surprise is waiting</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-shell reasons-section" id="reasons">
+      <div class="section-heading reveal"><p class="eyebrow">A few things worth remembering</p><h2>Reasons you’re <span>special</span></h2><p>Little reminders for any day you need a bit of brightness.</p></div>
+      <div class="reasons-grid">
+        <article class="reason-card reveal"><span class="reason-icon">🌷</span><span class="reason-index">01 / HEART</span><h3>Your kindness</h3><p>The care you show can make a difference, even in ways you may not notice.</p></article>
+        <article class="reason-card reveal"><span class="reason-icon">🌟</span><span class="reason-index">02 / LIGHT</span><h3>Your own spark</h3><p>You don’t have to be like anyone else. Your own personality is what makes you you.</p></article>
+        <article class="reason-card reveal"><span class="reason-icon">🦋</span><span class="reason-index">03 / GROWTH</span><h3>Your possibilities</h3><p>There are so many things to learn, places to explore, and dreams to discover.</p></article>
+        <article class="reason-card reveal"><span class="reason-icon">💗</span><span class="reason-index">04 / APPRECIATION</span><h3>You deserve joy</h3><p>You deserve moments that make you smile, people who respect you, and chances to shine.</p></article>
+      </div>
+    </section>
+
+    <section class="garden-section" id="garden">
+      <div class="section-shell garden-inner">
+        <div class="section-heading reveal"><p class="eyebrow">A quiet corner just for you</p><h2>Welcome to the <span>memory garden</span></h2><p>No made-up memories—just a space for the moments you choose to keep.</p></div>
+        <div class="garden-art reveal" aria-label="Decorative glowing flowers"><div class="garden-moon"></div><div class="garden-flower flower-a"><i>✿</i><b></b></div><div class="garden-flower flower-b"><i>✿</i><b></b></div><div class="garden-flower flower-c"><i>✿</i><b></b></div><div class="garden-grass"></div><span class="garden-butterfly">🦋</span><span class="garden-star garden-star-a">✧</span><span class="garden-star garden-star-b">✦</span></div>
+        <div class="memory-note glass-card reveal"><span class="note-icon">✎</span><div><h3>Your memories go here</h3><p>Edit this little note in <code>index.html</code> to add a favourite moment, an inside joke, or a memory that is truly yours.</p></div><span class="note-arrow">↗</span></div>
+      </div>
+    </section>
+
+    <section class="message-section section-shell" id="message">
+      <div class="message-orb" aria-hidden="true">♡</div>
+      <div class="message-card reveal">
+        <div class="message-top"><span class="tiny-label">A NOTE FROM THE HEART</span><span class="message-stars">✦ ✧ ✦</span></div>
+        <div class="letter-mark">“</div>
+        <!-- Edit the message below directly in index.html whenever you want. -->
+        <div class="letter-content">
+          <p class="letter-greeting">Dear Kinjal 💖,</p>
+          <p>You are a truly special sister, and this little website is created to celebrate the beautiful bond between a brother and his sister. May your life always be filled with happiness, smiles, success, and wonderful moments.</p>
+          <p class="letter-signoff">With lots of respect and best wishes,<br><strong>Your Brother, Rahul 💙</strong></p>
+        </div>
+        <div class="message-bottom"><span class="signature-line"></span><span>MADE FOR YOUR LITTLE UNIVERSE</span></div>
+      </div>
+      <div class="secret-message reveal">
+        <div class="secret-symbol">✧</div><p class="eyebrow">One more little thing</p><h3>A secret message, <span>just for you.</span></h3>
+        <p id="secret-copy" class="secret-copy" aria-live="polite">There’s a tiny message tucked away here. Ready to reveal it?</p>
+        <button class="button button-ghost" id="secret-button">Reveal my message <span>♡</span></button>
+      </div>
+    </section>
+
+    <section class="celebration-section section-shell">
+      <div class="celebration-panel reveal"><div class="celebration-decoration">✦</div><p class="eyebrow">A little extra sparkle</p><h2>Today deserves<br><span>a little celebration.</span></h2><p>Press the button and let the universe celebrate you for a moment.</p><button class="button button-primary" id="celebrate-button">Celebrate Kinjal <span>✧</span></button></div>
+    </section>
+
+    <footer class="site-footer"><span>Made by Mohiy</span></footer>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
